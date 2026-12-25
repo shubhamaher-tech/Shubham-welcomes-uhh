@@ -21,5 +21,4 @@ A personal portfolio website showcasing Shubham's skills, projects, experience, 
 - **Icons**: Font Awesome
 
 
-
-https://personalweb-1-iaqb.onrender.com/
+https://delightful-puffpuff-02a473.netlify.app
